@@ -9,12 +9,12 @@ import About from "./pages/About";
 
 function App() {
   const students = [
-    { id: 1, name: "Amal Perera", age: 21, course: "Information Technology", isActive: true },
-    { id: 2, name: "Nimesha Silva", age: 22, course: "Business Management", isActive: false },
-    { id: 3, name: "Kasun Fernando", age: 20, course: "Engineering", isActive: true },
-    { id: 4, name: "Dilani Ranasinghe", age: 23, course: "Information Technology", isActive: true },
-    { id: 5, name: "Tharindu Wijesinghe", age: 21, course: "Business Management", isActive: false },
-    { id: 6, name: "Sanduni Jayawardena", age: 22, course: "Engineering", isActive: true }
+    { id: 1, name: "Vathumy", age: 19, course: "Information Technology", isActive: true },
+    { id: 2, name: "Agastigan", age: 22, course: "Business Management", isActive: false },
+    { id: 3, name: "Kiruthika", age: 26, course: "Engineering", isActive: true },
+    { id: 4, name: "Pooja", age: 23, course: "Information Technology", isActive: true },
+    { id: 5, name: "Abisha", age: 22, course: "Business Management", isActive: false },
+    { id: 6, name: "Jey", age: 29, course: "Engineering", isActive: true }
   ];
 
   useEffect(() => {
